@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "files.autoSave": "off", // Automatically saves files after a delay
   "editor.minimap.enabled": false, // Disables the minimap
   "editor.wordWrap": "off", // Enables word wrapping
@@ -47,3 +48,7 @@
     }
   }
 }
+=======
+    "chatgpt.openOnStartup": true
+}
+>>>>>>> d1bd764b7d885b4f0db9bb7e34b492df8d261b0c
